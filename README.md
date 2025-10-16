@@ -6,6 +6,6 @@ A cool music bot for Discord.
 
 - Terence
 - Josito
-- Googlelabs Jual
+- Googlelabs Jules-bot
 
 Features will be added as per the roadmap.
